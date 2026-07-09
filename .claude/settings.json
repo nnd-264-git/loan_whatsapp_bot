@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr -i \"openai\\\\|anthropic\\\\|claude\")",
+      "Bash(node src/server.js)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git rm *)",
+      "Bash(git check-ignore *)"
+    ]
+  }
+}
